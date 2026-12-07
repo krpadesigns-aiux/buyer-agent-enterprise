@@ -1,0 +1,161 @@
+*{box-sizing:border-box}body{margin:0;background:var(--sapBackgroundColor, #f5f6f7);color:var(--sapTextColor, #1d2d3e);font-family:var(--sapFontFamily, "72","Segoe UI",Arial,sans-serif);font-size:15px}header{min-height:64px;background:var(--sapGroup_ContentBackground, white);border-bottom:1px solid var(--sapGroup_ContentBorderColor, #d9dfe5);display:flex;align-items:center;justify-content:space-between;padding:12px 32px;gap:20px}header strong{font-size:19px}header span{margin-left:12px;color:var(--sapContent_LabelColor, #556b82);font-size:13px}nav,.actions{display:flex;gap:8px;flex-wrap:wrap}main{max-width:1440px;margin:auto;padding:36px 40px}section{background:var(--sapGroup_ContentBackground, white);border:1px solid var(--sapGroup_ContentBorderColor, #d9dfe5);border-radius:8px;padding:24px;margin:20px 0;min-width:0}p{line-height:1.55;color:var(--sapTextColor, #42566b)}.eyebrow{font-size:12px;letter-spacing:.07em;font-weight:600;color:var(--sapContent_LabelColor, #526a82);margin-bottom:12px}.metrics{display:flex;flex-wrap:wrap;gap:24px;padding:20px 0}.metrics>div{flex:1;min-width:110px;display:flex;flex-direction:column;gap:10px}.metrics strong{font-size:28px;font-weight:600}.metrics .date{font-size:20px}.workspace{display:grid;grid-template-columns:minmax(250px,340px) minmax(0,1fr);gap:20px}.workspace section{margin:20px 0}.workspace ui5-checkbox{display:block}.field{display:flex;flex-direction:column;gap:6px;margin:14px 0}.muted,small{color:var(--sapContent_LabelColor, #526a82)}small{display:block;margin-top:5px}.risk{padding:16px;background:#fff8e7;border-left:4px solid #e5a000;margin:18px 0}.risk p{margin-bottom:0}table{border-collapse:collapse;width:100%;text-align:left;font-size:13px}th,td{padding:14px 10px;border-bottom:1px solid var(--sapList_BorderColor, #e3e8ed);vertical-align:top}th{background:var(--sapBackgroundColor, #f5f6f7)}.scroll{overflow:auto;max-height:440px}hr{border:0;border-top:1px solid var(--sapGroup_ContentBorderColor, #d9dfe5);margin:20px 0}.dialog{max-width:500px;padding:16px}.demo{white-space:nowrap}@media(max-width:850px){header{flex-wrap:wrap;padding:12px 20px}main{padding:20px}.workspace{grid-template-columns:1fr}.demo{display:none}}
+
+ui5-table{width:100%}ui5-message-strip{margin:12px 0}ui5-table-cell small{font-size:0.75rem}nav ui5-button[aria-pressed="true"]{box-shadow:inset 0 -2px var(--sapSelectedColor,#0070f2)}
+
+.dialog-actions{display:flex;justify-content:flex-end;gap:8px;padding:8px 16px;width:100%}
+.app-body.with-conversation{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,440px)}.with-conversation main{width:100%;padding:24px;min-width:0}.with-conversation .workspace{grid-template-columns:1fr}.conversation{background:var(--sapGroup_ContentBackground,white);border-left:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5);padding:20px;min-width:0}.conversation-head{display:flex;justify-content:space-between;align-items:center}.prompt-list{display:grid;gap:4px;margin:16px 0}.prompt-list ui5-button{width:100%;height:auto;min-height:36px;white-space:normal}.conversation form{display:grid;gap:8px}.response{margin-top:24px;border-top:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5);padding-top:16px}.response .metrics{gap:12px}.audit-row{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--sapList_BorderColor,#e3e8ed)}.audit-row strong{min-width:100px}.audit-row span{overflow-wrap:anywhere}@media(max-width:850px){.app-body.with-conversation{grid-template-columns:1fr}.conversation{border-left:0;border-top:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5)}}
+.workspace{align-items:start}.conversation ui5-input{width:100%}.prompt-disclosure{margin:16px 0}.prompt-disclosure summary{cursor:pointer;color:var(--sapLinkColor,#0064d9);font-weight:600}.question-display{background:var(--sapBackgroundColor,#f5f6f7);padding:12px;border-radius:8px}.response-component{margin:12px 0}.response .authority-metrics strong{font-size:20px}.response .scroll{overflow-x:auto}.response ui5-table{min-width:650px}.audit-row span{color:var(--sapTextColor,#1d2d3e)}.field ui5-input{width:100%}
+
+.skip-link{position:absolute;left:12px;top:8px;transform:translateY(-200%);z-index:1000;background:var(--sapGroup_ContentBackground,white);color:var(--sapLinkColor,#0064d9);padding:12px;border:2px solid currentColor;border-radius:4px}.skip-link:focus{transform:none}main:focus{outline:none}main:focus-visible{outline:2px solid var(--sapContent_FocusColor,#0057b8);outline-offset:-3px}nav ui5-button[aria-current="page"]{box-shadow:inset 0 -2px var(--sapSelectedColor,#0070f2)}.scroll ui5-table{min-width:620px}.actions{margin-bottom:12px}.conversation{overflow-wrap:anywhere}@media(max-width:600px){header{gap:8px;padding:12px 16px}main,.with-conversation main{padding:16px}section{padding:16px}.workspace{gap:0}.workspace section{margin:10px 0}.metrics{gap:16px}.audit-row{flex-direction:column;gap:4px}.dialog{max-width:80vw}.conversation{padding:16px}}
+.product-header{padding:0 16px 0 0;gap:8px;min-height:48px}.product-header ui5-shellbar{flex:1;min-width:0}.disclaimer{font-size:12px;padding:8px 20px;border-bottom:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5);background:var(--sapGroup_ContentBackground,white)}.app-body{display:grid;grid-template-columns:210px minmax(0,1fr);min-height:calc(100vh - 90px)}.app-body.with-conversation{grid-template-columns:210px minmax(0,1fr) minmax(320px,400px)}.side{display:block;min-width:0;background:var(--sapGroup_ContentBackground,white);border-right:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5)}.side ui5-side-navigation{width:100%;height:100%;min-height:calc(100vh - 90px)}main{width:100%;margin:0;padding:24px;min-width:0}.workspace{grid-template-columns:minmax(230px,280px) minmax(0,1fr)}.demo-controls{padding:12px;background:var(--sapBackgroundColor,#f5f6f7);margin:12px 0}.demo-controls summary{cursor:pointer;font-weight:600}.conversation:focus{outline:2px solid var(--sapContent_FocusColor,#0057b8);outline-offset:-2px}.conversation .prompt-list{gap:8px}.conversation .prompt-list ui5-button{white-space:normal}.response .metrics{flex-wrap:wrap}@media(max-width:1100px){.workspace{grid-template-columns:1fr}.app-body.with-conversation{grid-template-columns:180px minmax(0,1fr) 330px}.app-body{grid-template-columns:180px minmax(0,1fr)}}@media(max-width:760px){.app-body,.app-body.with-conversation{grid-template-columns:1fr}.side ui5-side-navigation{height:auto;min-height:0}.conversation{position:fixed;inset:0;z-index:10;overflow:auto;padding:20px}.product-header{flex-wrap:nowrap}}
+.product-header{display:flex;align-items:center;background:var(--sapGroup_ContentBackground,white);border-bottom:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5)}.app-body{grid-template-columns:256px minmax(0,1fr)}.app-body.with-conversation{grid-template-columns:256px minmax(0,1fr) minmax(320px,400px)}.side{overflow:hidden}.with-conversation .workspace{display:flex;flex-direction:column}.with-conversation .workspace section{width:100%}.with-conversation .workspace section:nth-child(2){order:-1}.workspace .scroll{max-height:540px}.workspace section{margin:12px 0}@media(max-width:760px){.app-body,.app-body.with-conversation{grid-template-columns:1fr}}
+.with-conversation .workspace section:nth-child(2){order:-1}.current-rule{font-size:13px;padding:8px;background:var(--sapBackgroundColor,#f5f6f7);border-radius:4px}.audit-row strong{min-width:150px}.side ui5-side-navigation{min-width:0}
+
+.stamp{margin-bottom:8px}@media(min-width:1101px){.app-body.with-conversation{grid-template-columns:200px minmax(0,1fr) 320px}.with-conversation main{padding:16px}.app-body .conversation{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto}}
+
+/* Release polish: maintain a usable evidence workspace at compact widths. */
+.scroll:focus-visible{outline:2px solid var(--sapContent_FocusColor,#0057b8);outline-offset:2px}
+.transaction-scroll{max-height:none}
+
+/* Item 5: purchase order selection treatment */
+ui5-button.po-selected{box-shadow:inset 0 -2px var(--sapSelectedColor,#0070f2);color:var(--sapSelectedColor,#0070f2)}
+ui5-table-row.row-selected{background:var(--sapList_SelectionBackgroundColor,#e8f3ff)}
+
+/* Item 7: metric hint subtext */
+.metric-hint{font-size:0.75rem;color:var(--sapContent_LabelColor,#526a82);line-height:1.4;margin-top:2px}
+.overview-cta{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.overview-hint{margin:0;font-size:0.875rem}
+
+/* Item 2: chat history layout */
+.chat-history{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:16px;padding:8px 0;min-height:60px}
+.chat-turn{display:flex;flex-direction:column;gap:8px}
+.chat-bubble{padding:10px 14px;border-radius:8px;font-size:14px;line-height:1.5;max-width:100%}
+.user-bubble{background:var(--sapList_SelectionBackgroundColor,#e8f3ff);color:var(--sapTextColor,#1d2d3e);align-self:flex-end;border-radius:12px 12px 2px 12px;font-weight:500}
+.agent-bubble{background:var(--sapGroup_ContentBackground,white);border:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5);border-radius:2px 12px 12px 12px}
+.earlier-turns{margin-top:8px;font-size:13px}.earlier-turns summary{cursor:pointer;color:var(--sapLinkColor,#0064d9)}
+.earlier-entry{padding:8px 0;border-top:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5);margin-top:8px}
+.conv-context{font-size:13px;margin:4px 0 12px}
+
+/* Item 2: quick reply chips above PromptInput */
+.quick-replies{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0 4px;padding:0}
+.quick-replies ui5-button{font-size:0.8125rem;min-height:28px;white-space:normal;text-align:left;height:auto}
+
+/* Item 1: conversation input row (PromptInput evaluated; deferred — see main.tsx comment) */
+.conv-input-row{display:grid;gap:6px;margin-top:4px}
+.conv-input-row ui5-input{width:100%}
+
+/* Item 8: risk rationale in evidence table — #756300 gives ~5.6:1 on white (WCAG AA) */
+.risk-rationale{color:#756300;font-style:italic;margin-top:3px}
+
+/* Conversation panel layout: flex column so PromptInput stays at bottom */
+.conversation{display:flex;flex-direction:column}
+.conversation .response-component{margin:8px 0}
+.conversation .metrics{gap:12px}
+.conversation .authority-metrics strong{font-size:20px}
+.conversation .scroll{overflow-x:auto}
+.conversation ui5-table{min-width:650px}
+@media(max-width:1100px){
+ .app-body,.app-body.with-conversation{grid-template-columns:180px minmax(0,1fr)}
+ .app-body.with-conversation .conversation{grid-column:2;position:static;max-height:none;overflow:visible;border-top:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5);border-left:0}
+ .with-conversation main{padding:24px}
+ .side{grid-row:1 / span 2}
+}
+@media(max-width:760px){
+ .app-body,.app-body.with-conversation{grid-template-columns:minmax(0,1fr)}
+ .side{grid-row:auto}
+ .side ui5-side-navigation{min-height:0;height:auto}
+ .app-body.with-conversation .conversation{grid-column:1;position:static;inset:auto;z-index:auto;max-height:none;overflow:visible;padding:16px}
+ main,.with-conversation main{padding:16px}
+ .product-header{padding-right:8px;gap:4px}
+ .product-header>ui5-button{flex-shrink:0}
+ .metrics>div{min-width:90px}
+ .workspace,.with-conversation .workspace{gap:0}
+ .workspace section{margin:10px 0}
+ .scroll{max-width:100%;overflow:auto}
+}
+
+/* Persistent assistant and footer; text actions retain button semantics. */
+#root{min-height:100dvh}
+.overview-cta>ui5-button{align-self:flex-start;width:auto}
+.disclaimer{position:sticky;bottom:0;z-index:5;min-height:32px;border-bottom:0;border-top:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5);text-align:center;color:var(--sapContent_LabelColor,#526a82)}
+.app-body.with-conversation{min-height:calc(100dvh - 80px)}
+.text-action{appearance:none;border:0;background:transparent;padding:4px 0;min-height:28px;color:var(--sapLinkColor,#0064d9);font:inherit;font-size:inherit;text-decoration:underline;text-underline-offset:3px;text-align:left;cursor:pointer;white-space:normal;overflow-wrap:anywhere}
+.text-action:hover{color:var(--sapLink_Hover_Color,#0057b8)}
+.text-action:focus-visible{outline:2px solid var(--sapContent_FocusColor,#0057b8);outline-offset:2px;border-radius:2px}
+.text-action[aria-pressed="true"]{font-weight:700}
+.product-header>.text-action{flex-shrink:0;margin-right:8px}
+.quick-replies{display:grid;gap:2px}
+.quick-replies>.text-action{font-size:13px;line-height:1.4}
+.review-page-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.review-page-heading>div:first-child{flex:1 1 260px;min-width:0}
+.review-primary{flex:0 0 auto;max-width:100%;padding-top:4px}
+@media(min-width:1101px){
+ .app-body.with-conversation .conversation{height:calc(100dvh - 80px);max-height:calc(100dvh - 80px);overflow:hidden;top:0;align-self:start}
+ .conversation-head,.conv-context,.quick-replies,.conv-input-row,.conversation>ui5-message-strip{flex-shrink:0}
+ .chat-history{min-height:0;overflow-y:auto}
+}
+@media(max-width:760px){.review-primary{padding:0 0 8px}.disclaimer{position:static}}
+
+/* Historical evidence: separate status, reason and concise risk label. */
+.evidence-decision{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;line-height:1.4;overflow-wrap:anywhere}
+.evidence-decision>ui5-object-status{max-width:100%}
+.evidence-decision>small{display:block;margin:0;font-size:.75rem;line-height:1.4}
+.evidence-decision>.risk-rationale{font-style:normal;color:#756300;font-weight:600}
+
+/* Static UI5 product title — no clickable branding or reserved logo space. */
+header.product-header{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 16px;gap:12px;flex-wrap:nowrap}
+.product-identity{display:flex;align-items:center;gap:16px;min-width:0;flex:1}
+.product-name{color:var(--sapShell_InteractiveTextColor,#004b88);flex-shrink:0}
+.product-edition{font-size:var(--sapFontSmallSize,.75rem);color:var(--sapTextColor,#1d2d3e);min-width:0}
+.product-header>.text-action{margin-right:0}
+@media(max-width:480px){header.product-header{padding:8px 12px;gap:8px}.product-identity{gap:8px;flex-wrap:wrap}.product-edition{font-size:.75rem}}
+
+/* Final contextual conversation: public SAP UI5 components, no imitation of proprietary FX. */
+@media(min-width:1201px){
+ .app-body.with-conversation{grid-template-columns:180px minmax(0,1fr) clamp(360px,28vw,440px)}
+ .app-body.with-conversation .conversation{height:calc(100dvh - 84px);max-height:calc(100dvh - 84px);top:0}
+ .assistant-shortcut{display:none}
+}
+@media(min-width:761px) and (max-width:1200px){
+ .app-body.with-conversation{grid-template-columns:180px minmax(0,1fr)}
+ .app-body.with-conversation .conversation{grid-column:2;position:static;height:auto;max-height:none;overflow:visible;border-left:0;border-top:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5)}
+ .side{grid-row:1 / span 2}
+}
+.conversation{padding:18px 18px 12px;gap:0;background:var(--sapGroup_ContentBackground,white)}
+.conversation-head{gap:10px;margin-bottom:10px}
+.assistant-mode{font-size:11px;color:var(--sapContent_LabelColor,#526a82)}
+.conv-context{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:9px 0 12px;margin:0;border-bottom:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5)}
+.conv-context>span{font-size:11px;color:var(--sapContent_LabelColor,#526a82)}
+.conv-context>strong{font-size:13px;font-weight:600}
+.chat-history{gap:20px;padding:16px 2px;scrollbar-width:thin;min-height:0;overflow:auto}
+.assistant-welcome{padding:16px 2px 0}
+.assistant-welcome p{font-size:14px;line-height:1.5;margin:8px 0}
+.assistant-welcome small{font-size:12px;line-height:1.5}
+.chat-turn{gap:12px}
+.user-bubble{font-weight:400;padding:10px 14px;max-width:94%;border-radius:12px 12px 3px 12px}
+.agent-bubble{padding:0 1px;background:transparent;border:0;border-radius:0;font-size:14px;line-height:1.5;min-width:0}
+.agent-bubble .stamp{font-size:11px;margin:0 0 8px}
+.conversation-evidence>p{margin:8px 0 12px;line-height:1.5;font-size:14px}
+.business-evidence-card{padding:12px;margin:10px 0;border:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5);border-radius:10px;background:var(--sapGroup_ContentBackground,white);min-width:0}
+.business-evidence-card>p{font-size:13px;line-height:1.5;margin:8px 0}
+.business-evidence-card>small{font-size:12px;line-height:1.45;margin:7px 0 0}
+.chat-evidence-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:12px 0;border-bottom:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5)}
+.chat-evidence-metrics strong{display:block;font-size:22px;font-weight:600}
+.chat-evidence-metrics small{font-size:11px;line-height:1.3;margin:2px 0 0}
+.chat-order-evidence{padding:12px 0;border-top:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5)}
+.chat-order-evidence:first-of-type{margin-top:8px}
+.chat-order-evidence p{font-size:13px;margin:6px 0}
+.chat-order-evidence small{font-size:12px;line-height:1.4;margin:3px 0 6px}
+.conversation .business-evidence-card .metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px 0}
+.conversation .business-evidence-card .metrics>div{min-width:0;gap:4px}
+.conversation .business-evidence-card .metrics strong{font-size:22px}
+.conversation-bottom{flex-shrink:0;border-top:1px solid var(--sapGroup_ContentBorderColor,#d9dfe5);padding-top:8px}
+.quick-replies{display:flex;flex-wrap:wrap;gap:3px 12px;margin:0 0 8px}
+.quick-replies>small{flex-basis:100%;margin:0;font-size:11px}
+.quick-replies>.text-action{font-size:12px;min-height:24px;padding:2px 0}
+.conv-input-row{display:block;margin-top:4px}
+.composer-label{display:block;margin:0 0 5px;font-size:12px}
+.composer{display:flex;align-items:center;gap:6px;padding:5px;border:1px solid var(--sapField_BorderColor,#89919a);border-radius:8px}
+.composer ui5-input{flex:1;min-width:0;width:auto}
+.composer ui5-button{flex:none}
+@media(max-width:1200px){.chat-history{max-height:560px;min-height:180px}}

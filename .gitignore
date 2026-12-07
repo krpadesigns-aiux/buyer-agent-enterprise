@@ -1,0 +1,10 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+
+# Local-only review material and dev environment
+evidence/
+docs/
+.claude/
+.mcp.json

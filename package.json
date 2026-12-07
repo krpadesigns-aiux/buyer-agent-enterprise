@@ -1,0 +1,37 @@
+{
+  "name": "buyer-agent-enterprise",
+  "version": "1.0.0",
+  "description": "Independent simulated enterprise purchasing design exploration",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run src",
+    "dev": "vite",
+    "build": "tsc && vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@ui5/webcomponents": "^2.29.0",
+    "@ui5/webcomponents-ai": "^2.29.0",
+    "@ui5/webcomponents-ai-react": "^2.29.0",
+    "@ui5/webcomponents-base": "^2.29.0",
+    "@ui5/webcomponents-fiori": "^2.29.0",
+    "@ui5/webcomponents-icons": "^2.29.0",
+    "@ui5/webcomponents-localization": "^2.29.0",
+    "@ui5/webcomponents-react": "^2.29.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "private": true
+}
