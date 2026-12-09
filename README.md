@@ -9,6 +9,16 @@ A working simulation of enterprise purchasing authority delegation, built with p
 
 ---
 
+## Specifications and engineering evidence
+
+The December enterprise simulation extends the earlier Personal Edition's documented bounded-autonomy research. The following implementation-derived specifications were curated December 9, 2026; the public enterprise commit history does not establish a separate spec-first chronology. No shared backend or inherited payment capability is claimed.
+
+- [Behavioral specification](docs/BEHAVIORAL-SPECIFICATION.md)
+- [Authority lifecycle and execution safeguards](docs/AUTHORITY-LIFECYCLE.md)
+- [Semantic contracts](docs/SEMANTIC-CONTRACTS.md)
+- [Requirements traceability and test evidence](docs/REQUIREMENTS-TRACEABILITY.md)
+- [Personal Edition foundation and original specifications](docs/PERSONAL-EDITION-FOUNDATION.md)
+
 ## The business problem
 
 A purchasing manager repeatedly approves routine supply orders. Those repeated approvals are a signal worth investigating — not proof that a rule-based delegation is safe. Removing human review without understanding the exception history can remove an important control.
